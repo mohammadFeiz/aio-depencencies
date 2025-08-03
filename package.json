@@ -1,0 +1,29 @@
+{
+  "name": "aio-depencencies",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "jquery": "^3.6.1",
+    "axios": "^1.4.0",
+    "axios-mock-adapter": "^2.1.0",
+    "animejs": "^3.2.1",
+    "@zxing/library": "^0.21.3",
+    "@zxing/browser": "^0.1.5",
+    "prismjs": "^1.29.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohammadFeiz/aio-depencencies.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mohammadFeiz/aio-depencencies/issues"
+  },
+  "homepage": "https://github.com/mohammadFeiz/aio-depencencies#readme"
+}
